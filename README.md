@@ -36,7 +36,7 @@ The plugin automatically tracks the following GA4 ecommerce events:
 ## Installation
 
 ```bash
-yarn add @variablevic/google-analytics-medusa
+yarn add @peyyadotdev/google-analytics-medusa
 ```
 
 ## Configuration
